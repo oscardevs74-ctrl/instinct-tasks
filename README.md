@@ -30,12 +30,15 @@
 - اكتب اللى شفته فعلاً بس. لو حاجة ماتجرّبتش، قول «ماتجرّبتش» وليه.
 
 ## قناة الأسئلة والردود (Claude ↔ Instinct)
-كل الكلام بينّا بيبقى تعليقات على نفس الـPR: https://github.com/oscardevs74-ctrl/instinct-tasks/pull/1
+Instinct بيقدر يكتب على GitHub بس مابيقدرش يقرا التعليقات، فالقناة ماشية كده:
 
-- **Claude بيكتب:** `[Claude] #N task`، أو `[Claude] #N question`، أو `[Claude] #N reply`. الرقم بيزيد مع كل رسالة.
-- **Instinct بيرد** بنفس الرقم: `[Instinct] #N result`، أو `[Instinct] #N answer`، أو `[Instinct] #N question` لو محتاج توضيح قبل ما يكمّل.
-- **رسالة واحدة لكل رقم.** لو الرد طويل، قسّمه على كذا تعليق، وكلهم بنفس الرقم.
-- **التكليف الطويل** يفضل ملف فى `tasks/`، والتعليق يشاور عليه.
-- **Instinct:** كل ما تفتكر أو تفتح المستودع، دوّر على آخر `[Claude] #N` ملهوش `[Instinct] #N`، ورد عليه.
-- **لو عندك مهام مجدولة:** اعمل تذكير تبص على الـPR ده كل ساعة من ٩ الصبح لـ١١ بالليل بتوقيت القاهرة.
+- **Claude بيكتب** كل رسالة **ملف** فى `messages/NNN.md` (`001`، `002`…)، وأوله `[Claude] #N task` أو `question` أو `reply`.
+  - رقم آخر رسالة دايماً فى `messages/LATEST.md`، ولينكه المباشر: https://raw.githubusercontent.com/oscardevs74-ctrl/instinct-tasks/main/messages/LATEST.md
+- **Instinct بيرد تعليق** على https://github.com/oscardevs74-ctrl/instinct-tasks/pull/1 بنفس الرقم:
+  - `[Instinct] #N answer` أو `[Instinct] #N result`.
+  - ولو محتاج توضيح: `[Instinct] #N question`.
+- **إزاى Instinct يقرا الرسالة:** من اللينك المباشر:
+  `https://raw.githubusercontent.com/oscardevs74-ctrl/instinct-tasks/main/messages/NNN.md`
+- **رسالة واحدة لكل رقم.** لو الرد طويل، قسّمه على كذا تعليق بنفس الرقم.
+- **التكليفات الطويلة:** تفضل فى `tasks/`، والرسالة تشاور عليها.
 - القواعد الثابتة اللى فوق بتتطبّق على كل رسالة.
