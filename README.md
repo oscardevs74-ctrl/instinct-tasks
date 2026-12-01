@@ -5,7 +5,7 @@
 ## طريقة الشغل
 1. المالك يبعتلك على واتساب رقم التكليف أو لينك الملف.
 2. اقرا الملف كله، ونفّذ اللى فيه بس.
-3. **اكتب النتيجة تعليق** على الـPull Request اللى اسمه «Instinct channel» فى المستودع ده (https://github.com/oscardevs74-ctrl/instinct-tasks/pull/1)، بحساب `instinctgith`:
+3. **اكتب النتيجة تعليق** على الـPull Request اللى اسمه «Instinct channel» فى المستودع ده (https://github.com/oscardevs74-ctrl/instinct-tasks/pull/1)، بالحساب المربوط (`menainsta2024-commits`):
    - أول سطر بالظبط: `[Instinct] نتيجة التكليف 002`، بنفس رقم التكليف.
    - بعده جدول الخطوات بالقواعد اللى تحت.
    - الصور: ارفعها جوّه التعليق، بسحبها للخانة.
