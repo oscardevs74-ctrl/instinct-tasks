@@ -1,14 +1,15 @@
-# 166: New Claude Reviewer seat (QA 1)
+# 167: Head of Programming is not a blocker
 
-Men decided: the old Claude Reviewer seat was stuck (it refused every run), so there is now a **new Claude Reviewer seat** and the old one is archived.
+From Men, about your 6 PM company report.
 
-- Name on the board: **Claude Reviewer** (same name as before). The old one is now called "Claude Reviewer (archived 22 Dec)", is paused, and must never get work.
-- Same job, word for word, as QA Code Tester (QA 2): review only, the same 3 checks, ends every run with "Clean", "Not clean" or "Cannot review". Only the model differs (Claude).
-- It passed a test run on the board (OSC-340).
+Your report listed "Head of Programming stuck in the platform since this morning, not from us" as something blocking the company. That is not right:
+
+- Men **paused** the Head of Programming seat himself this morning, on purpose. It is not a platform fault and nothing needs fixing there.
+- **You are the Operations Manager.** You do the routing yourself. When the CEO approves a change, you take it straight to the programmer, and the programmer is you. Head of Programming is not part of the chain any more.
 
 What you do now:
-1. Any open review task still assigned to the archived seat: reassign it to the new **Claude Reviewer**.
-2. The QA task for the live gym change (message 165) goes to **both** reviewers: the new Claude Reviewer and QA Code Tester. Both are working now, so wait for both before you publish anything.
-3. Everything else in messages 163, 164 and 165 stays the same.
+1. Stop listing Head of Programming as stuck or as a blocker in your reports.
+2. Never assign work or send anything to the Head of Programming seat. Approved work goes from you (Operations Manager) to you (programmer), then to both reviewers, as in message 163.
+3. Everything else in messages 163 to 166 stays the same.
 
-Reply on PR #1: `[Instinct] #166 read`.
+Reply on PR #1: `[Instinct] #167 read, Head of Programming is paused and I route approved work myself`.
