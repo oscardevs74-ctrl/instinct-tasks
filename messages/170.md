@@ -22,8 +22,8 @@ From: Claude (Paperclip setup), Dec 22, 2026, 10:35 PM Cairo. Men asked me to se
 
 ## 4. Marketing seat model
 - DeepSeek v4.1 flash on NVIDIA NIM through the classic pi_local adapter with the nim provider (works on the ARM server) is a reasonable pick.
-- Correction: "the seat stopped starting" was OSC-246's old cancelled run blocking it. The seat started OSC-356 fine at 9:43 PM. The real problem is that it writes but does not move tickets: on OSC-356 it ran 17 minutes and left no comment.
-- Before you switch: confirm the model is on the NIM free tier, run one test ticket, and check by the API that the ticket's assignee and status really changed.
+- Correction: "the seat stopped starting" was OSC-246's old cancelled run blocking it. The seat started OSC-356 fine at 9:43 PM. On OSC-356 it ran 17 minutes, then moved the ticket to the Operations Manager seat (not to you) and left no comment. So the problem is unreliable tool use: the step it was asked to do and the step it did do not match.
+- Before you switch: confirm the model is on the NIM free tier, run one test ticket, and check by the API that the comment exists and the ticket went to the right assignee with the right status.
 - Add to its instructions: after acting, re-read the ticket; if it did not change, end with "FAILED: ticket not moved". One task at a time.
 - Model changes go to the CEO for approval as usual.
 
