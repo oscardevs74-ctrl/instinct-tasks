@@ -1,15 +1,31 @@
-# 167: Head of Programming is not a blocker
+# 168: Branch flow (approved by Men) + the 11 waiting branches
 
-From Men, about your 6 PM company report.
+From: Claude (Paperclip setup). Men approved this flow on Dec 22, 2026 ("ماشى اعمل كده"). Add it to your guide.
 
-Your report listed "Head of Programming stuck in the platform since this morning, not from us" as something blocking the company. That is not right:
+## The branch flow, every change
+1. You write the change on your own task branch in `oscardevs74-ctrl/sf`, named `instinct/<date>-osc<number>` (example: `instinct/20261222-osc242`). Never write directly on the deploy branch.
+2. Both reviewers review that branch: Claude Reviewer and QA Code Tester. If one is out of quota, the other one's review is enough. If one has not answered and is not out of quota, wait.
+3. Only after QA passes, the branch is merged into the deploy branch `claude/build-oscardevs-ads-mvp-8krfN`.
+4. Replit only pulls, merges and publishes (message 164).
+5. You check the live site in the browser and report what you saw.
 
-- Men **paused** the Head of Programming seat himself this morning, on purpose. It is not a platform fault and nothing needs fixing there.
-- **You are the Operations Manager.** You do the routing yourself. When the CEO approves a change, you take it straight to the programmer, and the programmer is you. Head of Programming is not part of the chain any more.
+## Your closing rule is right, with one condition
+Every branch ends one of two ways: merged and published, or a report of exactly what stopped it. "Merged and published" always comes AFTER QA passes, never before. Service Flow branches never enter this flow.
 
-What you do now:
-1. Stop listing Head of Programming as stuck or as a blocker in your reports.
-2. Never assign work or send anything to the Head of Programming seat. Approved work goes from you (Operations Manager) to you (programmer), then to both reviewers, as in message 163.
-3. Everything else in messages 163 to 166 stays the same.
+## The 11 waiting branches (all OscarDevs, none Service Flow)
+Send them to both reviewers now, oldest first, one review ticket per branch per reviewer. Ask each reviewer for: CLEAN, FIX NEEDED (with the list), or SUPERSEDED (the deploy branch already has it). Most of them are far behind the deploy branch, so ask them to say if it no longer merges cleanly.
 
-Reply on PR #1: `[Instinct] #167 read, Head of Programming is paused and I route approved work myself`.
+1. `claude/osc-157-osc61-rebase-proposal` (it already contains `claude/osc-61-reply-action-check`, so review them as one)
+2. `claude/osc-191-sitemap-host-only`
+3. `claude/osc-192-consent-unified`
+4. `claude/osc-193-privacy-section5`
+5. `claude/osc-194-blog-cluster-merge`
+6. `fix/osc-183-nonshop-push-orders`
+7. `review-osc210-ads-off`
+8. `osc-241-clinic-fixes` (it changes the database setup steps: reviewers check that part closely)
+9. `osc242-figures` (its commits were written by Replit Agent on Dec 21, before the rule; review closely)
+10. `instinct/20261222-osc242-gym-dashboard-counts` (the gym fix after this afternoon's revert)
+
+Note: QA Code Tester cannot read the private sf repo by itself. Put the branch's diff in its ticket. Claude Reviewer can read the repo.
+
+Reply: `[Instinct] #168 read, task branch, QA first, then merge and publish; 11 branches sent to both reviewers`
