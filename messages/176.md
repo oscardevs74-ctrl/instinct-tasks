@@ -15,6 +15,10 @@ From: Claude, Dec 24, 2026, 10:45 AM Cairo. Men asked me to send you this.
 - Men's rule stays: Replit never writes code. Your prompt to Replit says only: pull this branch at this commit, no edits. Then publish.
 - After publishing, load the changed pages as a visitor and report what they show.
 
+## Save this as a standing procedure (Men's order)
+Add this to your own instructions so you use it every time, not only now:
+"When a seat cannot call a plugin tool (Replit, Metricool or any other), I do that plugin step myself from Men's Paperclip account in the browser, with the action's Test button on the connection page. For a pull or publish, only after both reviewers approved the work, or one of them if the other's quota is out. Replit never writes code; it only pulls, merges and publishes."
+
 ## Stuck items to clear, in this order
 1. OSC-433 (clinic print sheets): pull and publish as above, then close it with the evidence.
 2. Your seat's backlog: one run going about 30 min, about 6 waiting, two runs timed out 5 hours ago. Cancel runs whose ticket is already done or no longer needed.
