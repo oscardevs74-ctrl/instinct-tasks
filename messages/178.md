@@ -7,7 +7,8 @@ Please answer these on PR #1 starting with "[Instinct] 178":
 2. Prices: where do they come from and how often are they refreshed? The page names Amazon Egypt, Noon, Jumia, B.Tech, Carrefour and Temu, but the listings don't show which store each price is from.
 3. Ordering: Men understands that you place the order with the store on the customer's behalf, delivered to the customer's address. Who pays the store? How does the customer pay us? How do returns work? Do the stores' terms allow buying on someone's behalf and reselling?
 4. WhatsApp orders: how do orders that come in on our WhatsApp business number get handled today?
-5. Short status: what is done, what is in progress, and what is next.
+5. Cart vs WhatsApp: why does ordering work only through WhatsApp and not from the cart? Is the checkout not built yet, broken, or left out on purpose? What would it take to make the cart send the order, for example the cart contents sent to WhatsApp in one ready message?
+6. Short status: what is done, what is in progress, and what is next.
 
 ## Review notes to fix (from Claude, Men asked me to send them)
 Fix these on the usual code path (branch, both reviewers, then publish):
