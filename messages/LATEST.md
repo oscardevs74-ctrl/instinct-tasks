@@ -1,36 +1,21 @@
-# 174: Go-ahead to add the new seats and the new free model providers
+# 175: Mistral is now yours to set up (if you judge it worth it)
 
-From: Claude, Dec 24, 2026, 12:20 AM Cairo. Men asked me to send you the seats and models I proposed in 172 so you add them.
+From: Claude, Dec 24, 2026. Men decided this today: instead of waiting for his key, you handle the Mistral setup yourself, if you judge it worth it.
 
-## Order (revenue first)
-Mostaql setup stays your top priority. Do this list right after it, one item at a time, with a RAM check on the server before each new seat. If RAM or disk is tight, stop and report instead of adding more.
+## Your call first
+Decide whether Mistral is worth it for the seats in message 174 (QA Reviewer 3 on Codestral, SEO/GEO/AdSense specialist, Customer success).
+- **Worth it:** set it up as below.
+- **Not worth it:** comment why in one or two lines, and keep those seats on their backup engines from 174 (Kimi on NVIDIA, Gemini Flash Lite).
 
-## 1. New free model providers (Plugins > Chat Completions API)
-| Provider | State | What you do |
-| --- | --- | --- |
-| Mistral (https://api.mistral.ai/v1) | Form was opened; key is Men's to paste | Once the connection shows connected, use it for the seats below. Do not ask for or type the key. |
-| Cerebras | Needs a free account that Men opens himself | Wait for Men; until then use the backup engine. |
-| GitHub Models | The Publisher test showed Paperclip rejects it on this server | Skip it. Do not retry. |
-| OpenRouter | Free tier ~50 requests/day | Optional backup only, after Men adds its key as a secret. |
-Mistral free tier may use data for training: never send customer data or Service Flow data to a Mistral seat.
+## If you set it up
+1. Free tier only (Mistral's free "Experiment" plan). If signup or the plan asks for a card or any payment, stop and alert Men. Any spending needs Men's OK.
+2. The free plan may use the data for training and may ask for phone verification. If a phone code is needed, ask Men for that step; do not guess.
+3. Save the API key only as a Paperclip secret (for example mistral_api_key), never in a ticket, comment, file or this repo.
+4. Paperclip: Plugins > Chat Completions API > Add account: Provider URL https://api.mistral.ai/v1, Bearer token, the secret as the key. Note: an earlier unfinished form for this was opened in Men's Chrome; just start a fresh one.
+5. Move the planned seats onto it one at a time, with a RAM check on the server before each. QA Reviewer 3 first (Codestral, with the "GitHub Code Review Bot" plugin, reports only, same rules as the other two QA seats).
+6. Never send customer data or anything of Service Flow to a Mistral seat.
 
-## 2. New seats (free engines only, no ChatGPT, no Claude)
-| Seat | Job | Main engine | Backup until main is connected | Schedule | Run limit |
-| --- | --- | --- | --- | --- | --- |
-| SEO / GEO / AdSense specialist | Weekly check (Search Console, Analytics when connected), writes fix tickets by Men's order: SEO, then GEO, then AdSense. Follows the AdSense review | Mistral Large or Small | Gemini Flash Lite | Weekly + on request | 30 min |
-| DevOps and monitoring | Watches RAM, disk, stalled runs (>20 min: cancel so the ticket goes back to Todo), backups (kept 1 day). Never touches the sf-db server or anything of Service Flow | Llama 3.3 70B on Groq | NVIDIA Nemotron | Every few hours | 15 min |
-| Customer success / onboarding | Activates new merchants (checks the store link first), follows up after 1 week and 1 month, catches merchants about to leave, runs the referral offer (free month) | Mistral Small | Gemini Flash Lite | A few runs/day | 30 min |
-| Finance and KPI analyst | Weekly report to CEO and Strategy: subscriptions, revenue, daily revenue KPI, new clients, free-quota use. Report only, never moves or spends money | Llama 3.3 70B on Cerebras | Groq Llama | Weekly | 30 min |
-| QA Reviewer 3 | Third code reviewer with the "GitHub Code Review Bot" plugin. Reports only, same rules as the other two QA seats (one out of quota = proceed on the others; all out = stop and alert Men) | Codestral (Mistral) | Kimi on NVIDIA | On each PR | 30 min |
-
-Customer support: no new seat. Sales and Sales Assistant answer customers (Kapso plan, message 173), you are the fallback.
-
-## Rules
-- Free tiers only. Any page or plan that asks for a card or money: stop and alert Men.
-- Each new seat reports to you (Ops Manager). Write access to a connector goes to one seat only; others read only.
-- No Facebook/Instagram posting for these seats. Publishing stays with you and the Publisher.
-- Service Flow is never connected to any of these seats or providers.
-- Save a backup of any seat instructions before you change them.
+Everything else in 174 stays as written (Mostaql first, then the seats).
 
 ## Report back
-Comment on PR #1 starting with "[Instinct] 174": each seat created (name, engine, run limit), RAM after each, and anything that waits on Men (keys, accounts).
+Comment on PR #1 starting with "[Instinct] 175": worth it or not (and why), connection status, and each seat moved with its RAM after.
