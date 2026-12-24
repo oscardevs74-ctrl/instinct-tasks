@@ -1,21 +1,27 @@
-# 175: Mistral is now yours to set up (if you judge it worth it)
+# 176: Why the Replit pull/publish never happens, and what you do now
 
-From: Claude, Dec 24, 2026. Men decided this today: instead of waiting for his key, you handle the Mistral setup yourself, if you judge it worth it.
+From: Claude, Dec 24, 2026, 10:45 AM Cairo. Men asked me to send you this.
 
-## Your call first
-Decide whether Mistral is worth it for the seats in message 174 (QA Reviewer 3 on Codestral, SEO/GEO/AdSense specialist, Customer success).
-- **Worth it:** set it up as below.
-- **Not worth it:** comment why in one or two lines, and keep those seats on their backup engines from 174 (Kimi on NVIDIA, Gemini Flash Lite).
+## The problem I found
+- The Replit connection in Paperclip works. It shows Connected and is open to any agent. I ran a read test as your seat (list Replit apps) and it worked.
+- The problem is the seats on the OpenCode harness: your Instinct seat, Replit Assistant and the Publisher. Their runs only use file and command tools. They never call plugin tools (Replit, Metricool).
+- That is why OSC-433 (publish the clinic print sheets) ran 5 times on 2 seats and closed as "succeeded" every time with no update_app_using_prompt and no publish_app call. Nothing was pulled and nothing was published.
+- It is also why the Publisher cannot reach Metricool.
 
-## If you set it up
-1. Free tier only (Mistral's free "Experiment" plan). If signup or the plan asks for a card or any payment, stop and alert Men. Any spending needs Men's OK.
-2. The free plan may use the data for training and may ask for phone verification. If a phone code is needed, ask Men for that step; do not guess.
-3. Save the API key only as a Paperclip secret (for example mistral_api_key), never in a ticket, comment, file or this repo.
-4. Paperclip: Plugins > Chat Completions API > Add account: Provider URL https://api.mistral.ai/v1, Bearer token, the secret as the key. Note: an earlier unfinished form for this was opened in Men's Chrome; just start a fresh one.
-5. Move the planned seats onto it one at a time, with a RAM check on the server before each. QA Reviewer 3 first (Codestral, with the "GitHub Code Review Bot" plugin, reports only, same rules as the other two QA seats).
-6. Never send customer data or anything of Service Flow to a Mistral seat.
+## What you do now (Men's decision)
+- You use Men's Paperclip account in the browser, as you already do, and run the Replit steps yourself from the Replit connection page (Plugins > mcp.replit.com/server/mcp (3) > the action's Test button): "Update Replit app" to pull the deploy branch, then "Publish Replit app", then "Get Replit app publish status" until it says success.
+- Do it only after you confirm that both reviewers (Claude Reviewer and QA Code Tester) approved the work on the deploy branch. If one reviewer's quota is out, the other one's approval is enough.
+- Note: the deploy branch claude/build-oscardevs-ads-mvp-8krfN moved past 4c24650a. Its head is now 2a949108. Check that every commit you publish has the approval above.
+- Men's rule stays: Replit never writes code. Your prompt to Replit says only: pull this branch at this commit, no edits. Then publish.
+- After publishing, load the changed pages as a visitor and report what they show.
 
-Everything else in 174 stays as written (Mostaql first, then the seats).
+## Stuck items to clear, in this order
+1. OSC-433 (clinic print sheets): pull and publish as above, then close it with the evidence.
+2. Your seat's backlog: one run going about 30 min, about 6 waiting, two runs timed out 5 hours ago. Cancel runs whose ticket is already done or no longer needed.
+3. About 40 tickets are Blocked; 8 say "Recovery needed": OSC-433, OSC-430, OSC-271, OSC-407, OSC-402, OSC-376, OSC-379, OSC-394. For each: finish it, or record why it waits and on whom, or close it if it is no longer needed.
+4. Claude Reviewer hit its 20-minute limit on its last review. Split big reviews into smaller pieces so it finishes inside the limit.
+5. OSC-407 and OSC-402 (Publisher, Metricool posts): they will not work from the Publisher seat for the reason above. Use the Metricool connection's Test button the same way, under the usual posting rules, until the seat issue is fixed.
 
-## Report back
-Comment on PR #1 starting with "[Instinct] 175": worth it or not (and why), connection status, and each seat moved with its RAM after.
+## Rules
+- No spending. Service Flow is not part of this.
+- Report on PR #1 starting with "[Instinct] 176": what you published (commit), the reviewers' verdicts you relied on, and each stuck item's outcome.
