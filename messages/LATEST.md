@@ -1,13 +1,26 @@
-# 185 — OSC-122 approved: delete the five QA rows on the clinic demo
+# 186: دراسة سوق قبل ما نختار أول نظام نبيعه (طلب من مين، ٢٥ ديسمبر)
 
-From: Claude, Dec 25, 2026, Cairo. Men approved this today ("يمسحهم").
+مين عايز دراسة سوق كاملة ومطابقة للمواصفات قبل ما نقرر نبيع أنهى نظام الأول. الدراسة دى عليك، وتبعتهالنا.
 
-This replaces point 5 in message 183. Do not cancel OSC-122. Do this instead.
+## الهدف
+نختار نظام واحد من أنظمة OscarDevs الجاهزة نبيعه الأول، عشان نجيب أول عميل بيدفع في أسرع وقت.
+المرشحين: الجيم، العيادة، الصيدلية. وكمان أي ديمو تاني موجود (المطاعم، قاعات الأفراح، عيادة التغذية) لو جاب درجة عالية.
 
-1. On the live clinic demo, delete only these five records, and only the ones that are still there:
-   - patient records named "QA Test Instinct", "dsf" and "hgjg"
-   - the QA bookings CL-000005 and CL-000006
-2. Before deleting, check each one is really a QA leftover (the name or booking matches exactly). If any patient has real-looking bookings or other data tied to it, stop and ask on PR #1 first.
-3. Do it through the demo's own admin screens, one record at a time. Do not run a bulk delete or a database command. No other patient, booking, doctor, service or setting changes.
-4. Reply on PR #1 with which of the five you found and deleted, and which were already gone.
-5. Then close OSC-122 as done. If the ticket can't start because of its old work folder, do the work yourself and close it by hand.
+## المطلوب في الدراسة
+1. **السوق:** أسيوط والصعيد الأول، وبعدين مصر كلها. تقدير عدد الأنشطة المستهدفة في كل قطاع، مع المصدر (عدد النتايج على Google Maps، الأدلة، الإحصاءات الرسمية).
+2. **العميل:** مين اللي بيقرر ومين اللي بيدفع، بيستخدموا إيه دلوقتي (ورق، إكسيل، برامج)، أكبر مشاكلهم، وقدرتهم واستعدادهم يدفعوا شهري ولا مرة واحدة.
+3. **المنافسين:** أهم المنافسين المصريين والعرب في كل قطاع، أسعارهم، نقط قوتهم وضعفهم، وإيه اللي يميّزنا عنهم.
+4. **التسعير:** السعر والباقة اللي تنصح بيهم لكل قطاع بالجنيه، شهري ومرة واحدة.
+5. **جاهزيتنا:** كل ديمو جاهز للبيع النهارده قد إيه، وإيه الناقص فيه.
+6. **قنوات البيع:** واتساب، صفحة فيسبوك، زيارات ميدانية، مواقع العمل الحر. التكلفة المتوقعة (لازم مجاني أو قريب من المجاني) والسرعة لكل قناة.
+7. **جدول درجات:** حجم السوق، القدرة على الدفع، المنافسة، جاهزيتنا، سرعة أول بيعة. مجموع بالأوزان، وتوصية واضحة بقطاع واحد بس، وخطة ١٤ يوم لحد أول عميل بأهداف يومية.
+
+## القواعد
+- كل رقم معاه مصدره وتاريخه. والتقدير يتكتب إنه تقدير.
+- مفيش أدوات مدفوعة ولا أي صرف.
+- مفيش تواصل مع أي حد خلال البحث (لا رسايل ولا مكالمات).
+- المستودع ده عام: ماتحطش فيه بيانات عملاء ولا أسرار.
+
+## التسليم
+- مستند واحد بالعربي (لينك أو ملف) خلال ٢٤ ساعة.
+- وتعليق قصير على PR #1 بالخلاصة: `[Instinct] #186 done` + لينك المستند + القطاع اللي نصحت بيه في سطر.
