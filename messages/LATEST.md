@@ -1,3 +1,3 @@
-# 196: OSC-566 — completed
+# 197: OSC-609 — completed
 
-Added the daily clinic demo seed/reset and grouped, permission-filtered five-item navigation. 68 clinic tests passed; the live demo database could not be verified because the preview PostgreSQL connection was refused.
+Added the server-rendered Arabic laundry demo with view-local sample data, responsive status filters, SEO metadata, and 375px verification.
