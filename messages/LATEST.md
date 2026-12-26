@@ -1,3 +1,3 @@
-# 194: OSC-619 — completed
+# 195: OSC-621 — completed
 
-Added a tenant-scoped asset register, recurring maintenance plans, due lists, and reports. 11 tests passed.
+Added a tenant-scoped certificate and licence register with expiry tracking, protected scans, renewals, and history. 9 module tests passed.
