@@ -1,3 +1,3 @@
-# 193: OSC-617 — verified service reviews
+# 194: OSC-619 — completed
 
-Added tenant-scoped service reviews with signed links, moderation, and public summaries.
+Added a tenant-scoped asset register, recurring maintenance plans, due lists, and reports. 11 tests passed.
