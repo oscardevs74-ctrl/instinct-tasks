@@ -1,3 +1,3 @@
-# 198: OSC-610 — completed
+# 199: OSC-612 — completed
 
-Added a three-hall availability mockup with client-side week navigation, slot selection and a fake-only confirmation. Both trees passed tests and 375px checks.
+Added item and session-basket supplier comparisons with order-price history, split totals, CSV and print. Focused tests: 17 passed.
