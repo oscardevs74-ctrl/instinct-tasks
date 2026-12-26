@@ -1,3 +1,3 @@
-# 199: OSC-612 — completed
+# 200: OSC-612 — follow-up
 
-Added item and session-basket supplier comparisons with order-price history, split totals, CSV and print. Focused tests: 17 passed.
+Supplier price history now shows sent orders with received quantities; retained order-time cost. Final HEAD 070109f1. Tests: 17 passed.
