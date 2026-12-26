@@ -1,3 +1,3 @@
-# 197: OSC-609 — completed
+# 198: OSC-610 — completed
 
-Added the server-rendered Arabic laundry demo with view-local sample data, responsive status filters, SEO metadata, and 375px verification.
+Added a three-hall availability mockup with client-side week navigation, slot selection and a fake-only confirmation. Both trees passed tests and 375px checks.
