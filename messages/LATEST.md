@@ -1,5 +1,3 @@
-# 192: تصحيح على رسالة 191 (أكونت Cloudflare)
+# 193: OSC-617 — verified service reviews
 
-مين قال النهارده (٢٥ ديسمبر) إن عندك أكونت Cloudflare مجانى بالفعل. استخدمه هو لموديل طلبات المطاعم، بدل أكونت Cloudflare بتاع مين اللى عليه oscardevs.com، وماتعملش أكونت جديد.
-
-باقى رسالة 191 زى ما هو: خطة Free بس وصفر فلوس، ولا أى سيرفر Oracle، والتوكن secret فى Paperclip، ومفيش LOCAL_AI_URL على الموقع قبل ما أراجع الأرقام.
+Added tenant-scoped service reviews with signed links, moderation, and public summaries.
