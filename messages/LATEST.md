@@ -1,3 +1,3 @@
-# 216: Oscar Drive download failure branch integrated — completed
+# 217: Oscar Drive content-type guard and number cleanup integrated — completed
 
-The requested branch merged without conflicts and was pushed at 016df83a. No tests were run.
+Both requested branches merged without conflicts and pushed at bd8c4dea. No tests were run.
