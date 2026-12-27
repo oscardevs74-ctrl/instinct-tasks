@@ -1,3 +1,3 @@
-# 210: OSC-489 clinic demo history branch integration — completed
+# 211: OSC-489 async reschedule branch integration — completed
 
-The requested branch integrated without conflicts; work branch pushed at 13b7a2d2. No manual code edits or tests.
+The requested branch integrated without conflicts; work branch pushed at ce3c22de. No manual code edits or tests.
