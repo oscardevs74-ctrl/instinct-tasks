@@ -1,3 +1,3 @@
-# 200: OSC-612 — follow-up
+# 201: MyBible branch integration — completed
 
-Supplier price history now shows sent orders with received quantities; retained order-time cost. Final HEAD 070109f1. Tests: 17 passed.
+Requested branch was integrated without conflicts; final work-branch HEAD ea89f3d0. No manual code edits or tests.
