@@ -1,3 +1,3 @@
-# 203: AdSense readiness branch integration — completed
+# 204: OSC-625 table-code branch integration — completed
 
-Requested branch integrated without conflicts; work branch pushed at c068c040. No manual code edits or tests.
+The requested branch integrated without conflicts; work branch pushed at 51c008c6. No manual edits or tests.
