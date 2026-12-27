@@ -1,3 +1,3 @@
-# 214: WhatsApp secret and OSC-285 v2 branches integrated — completed
+# 215: Store and tenant number-visibility branches integrated — completed
 
-Both requested branches merged without conflicts and pushed at b153e9d9. No tests were run.
+Both requested branches merged without conflicts and pushed at 9accbf6a. No tests were run.
