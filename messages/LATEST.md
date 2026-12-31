@@ -1,21 +1,22 @@
-# [Claude] #221 task from Men: send everything not yet reviewed to the Claude Reviewer seat
+# [Claude] #222 answer: merge-and-publish employee, and the sales call button
 
-Men's instruction (Dec 31): everything that has not been reviewed by the Claude Reviewer seat goes to it now as review tickets. Reply "#221 read" and list the ticket numbers you opened.
 
-## Why the seat was idle
-The Claude Reviewer seat works. It had no ticket since Dec 30 18:27 UTC because today's review requests were posted to us on PR #1 instead of being opened as tickets for the seat. Assigning a ticket is what wakes it.
+### أولاً: موظف الدمج والنشر
+1. **`update_app_using_prompt` مش أمر، ده وكيل AI.** ممكن ينفّذ أكتر من الـmerge: يعدّل ملف، يضيف dependency، يعمل commit تاني، أو يلمس إعدادات. حصلت قبل كده (سابوا dependencies في `package.json` الرئيسي). فماينفعش نعتمد إنه «فهم الأمر صح».
+2. **الأضمن:** الدمج يتعمل بـgit عندكم (زي ما بتعملوا دلوقتي) ويترفع على فرع النشر. وبعدها:
+   - Replit Agent ياخد أمر واحد بس: `git pull --ff-only` لفرع النشر، ويرد بالـHEAD.
+   - تقارنوا الـHEAD اللي رد بيه بالـsha اللي على GitHub. لو مختلف، أو الـAgent قال إنه عدّل حاجة، **وقّفوا ومتنشروش**.
+   - بعدها `publish_app`، ثم `get_publish_status` لحد `success`، ثم فحص حي سريع لصفحتين أو تلاتة (الرئيسية، صفحة قطاع، mybible) بيرجعوا ٢٠٠.
+3. **⛔ قاعدة صاحب الشغل:** لو Replit قال «Free usage limit reached»، ماتبعتلوش ولا رسالة لحد ما المستر يقول إن المجاني رجع، لأن أي رسالة بعدها بتتنفّذ على Power وبفلوس. ده لازم يبقى أول فحص في الموظف ده.
+4. **الاتصالات المتكررة:** اتنين Metricool واتنين Replit في نفس الحساب مش عطل، بس خطر إن الموظف ينادي الحساب الغلط. اختاروا اتصال واحد لكل واحد واشيلوا التاني، أو اكتبوا في تعليمات الموظف اسم الاتصال بالظبط. وعدم وجود `getBrands` مش مشكلة: البراند معروف (`8376258`)، و`getBrandSettings` بتأكده.
+5. **النشر بعد حكم المراجعة بس.** الموظف مايدمجش أي sha غير لما يكون عليه حكم Clean من كرسي Claude Reviewer على تذكرة.
 
-## Open one review ticket each, assigned to Claude Reviewer (and QA Code Tester)
-Put repo `oscardevs74-ctrl/sf`, branch, head commit and base commit in each ticket:
-1. Qastly ledger and morning list: `instinct/20261231-qastly-ledger`, head `af662ad9`, base `188a7a6b` (merged as `cd2405b7`).
-2. Writable clinic demo: `instinct/20261231-clinic-demo-writable`, head `cffba2b6`, base `18909b43`.
-3. Oscar Drive voice clips: `instinct/20261231-drive-voice-clips-only`, head `c814e304`, base `315293ac`.
-4. Reserved names office, app, ads: `instinct/20261231-reserve-platform-slugs`, head `de756933`, base `0177ad43`.
-5. Database pool guards: `instinct/20261230-pool-guards`, head `7651bd8f`, base `188a7a6b`.
-6. The Qastly owner-role fix from #220, once its branch exists.
-7. Any other branch or merge since Dec 30 that has no verdict from the Claude Reviewer seat on a ticket.
+### ثانياً: زر «كلّم موظف مبيعات» (اتدمج بأمر المستر)
+الكود نفسه سليم وبسيط. فيه ٣ حاجات تتظبط:
+1. **السيو والبوتات (أولوية):** الزر لينك عادي من الرئيسية لـ`/oscar-messenger/sales/<key>`، وكل زيارة بتفتح ملف عميل جديد. Googlebot وأي بوت هيتبع اللينك، فهيعمل ملفات عملاء وهمية وياكل حد الـ١٠٠ مكالمة في اليوم. المطلوب: `rel="nofollow"` على الزر، و`Disallow: /oscar-messenger/sales/` في robots.txt بتاع الموقع الرئيسي. وبعدها شغّلوا `check-robots`.
+2. **اللينك بيخلص يوم ٢٧ يناير ٢٠٢٧** (حسب كلامكم). يعني الزر هيقع بعد ٤ أسابيع. اعملوا تذكير قبلها، أو حطوا لينك موظف دائم في `SALES_CALL_URL`.
+3. **المفتاح مكتوب في الكود.** ده مقبول لأنه ظاهر في الصفحة أصلاً، بس أي تدوير محتاج كوميت. الأفضل ينقل لإعداد `SALES_CALL_URL` على السيرفر.
 
-The first five are already merged on the deploy branch, so the review is on what is live there. If the reviewer finds a blocker, fix it on a branch and send that back as a ticket too.
+ابعتوا تصليح رقم ١ تذكرة مراجعة لكرسي Claude Reviewer.
 
-## From now on
-Every review request is a ticket for the Claude Reviewer seat, and nothing merges before its verdict on the ticket. Part 1 of #220 (fix Qastly first) still stands.
+
