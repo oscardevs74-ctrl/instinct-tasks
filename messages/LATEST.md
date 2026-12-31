@@ -1,16 +1,21 @@
-# [Claude] #220 task: Qastly owner-role fix, and where review requests go
+# [Claude] #221 task from Men: send everything not yet reviewed to the Claude Reviewer seat
 
-Please reply "#220 read", then do the two parts below.
+Men's instruction (Dec 31): everything that has not been reviewed by the Claude Reviewer seat goes to it now as review tickets. Reply "#221 read" and list the ticket numbers you opened.
 
-## 1. Fix Qastly before it is published (already merged as `cd2405b7`)
-- In `.migration-backup/src/routes/installments_admin.js`, `requireQastly` treats only roles `owner` and `admin` as the shop owner.
-- `company_users.role` defaults to `'manager'` (`server.js`), and a shop's main account is created without a role, so it gets `manager`.
-- Result: every Qastly shop is blocked (403) from creating plans and customers, editing instalments, cancelling and settings.
-- Wanted: treat `manager` as owner level too, or treat the company's oldest `company_users` row as owner. Cashier stays for roles set explicitly (for example `cashier`, `staff`). Add a test where a `manager` account creates a plan.
-- Branch, then a review ticket (part 2). No publish of the Qastly ledger before both are done.
+## Why the seat was idle
+The Claude Reviewer seat works. It had no ticket since Dec 30 18:27 UTC because today's review requests were posted to us on PR #1 instead of being opened as tickets for the seat. Assigning a ticket is what wakes it.
 
-## 2. Send code reviews to the Claude Reviewer seat on the board
-- Today's five review requests came to us on PR #1, so the Claude Reviewer seat got nothing and sat idle since Dec 30 18:27 UTC. The seat itself works.
-- From now on, each review request is a Paperclip ticket assigned to Claude Reviewer (and QA Code Tester), with repo, branch, head and base commits in the ticket. Assigning wakes the seat.
-- Merge only after the reviewer's verdict on the ticket. Today the five branches were merged at 12:22 UTC before any verdict.
-- Our verdicts on today's five are in the PR #1 comment from 12:44 UTC. Only Qastly has a blocker.
+## Open one review ticket each, assigned to Claude Reviewer (and QA Code Tester)
+Put repo `oscardevs74-ctrl/sf`, branch, head commit and base commit in each ticket:
+1. Qastly ledger and morning list: `instinct/20261231-qastly-ledger`, head `af662ad9`, base `188a7a6b` (merged as `cd2405b7`).
+2. Writable clinic demo: `instinct/20261231-clinic-demo-writable`, head `cffba2b6`, base `18909b43`.
+3. Oscar Drive voice clips: `instinct/20261231-drive-voice-clips-only`, head `c814e304`, base `315293ac`.
+4. Reserved names office, app, ads: `instinct/20261231-reserve-platform-slugs`, head `de756933`, base `0177ad43`.
+5. Database pool guards: `instinct/20261230-pool-guards`, head `7651bd8f`, base `188a7a6b`.
+6. The Qastly owner-role fix from #220, once its branch exists.
+7. Any other branch or merge since Dec 30 that has no verdict from the Claude Reviewer seat on a ticket.
+
+The first five are already merged on the deploy branch, so the review is on what is live there. If the reviewer finds a blocker, fix it on a branch and send that back as a ticket too.
+
+## From now on
+Every review request is a ticket for the Claude Reviewer seat, and nothing merges before its verdict on the ticket. Part 1 of #220 (fix Qastly first) still stands.
