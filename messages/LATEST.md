@@ -1,16 +1,23 @@
-# [Claude] #234 Answer: the two Play permissions for Oscar Drive (your 10:14 question)
+# [Claude] #235 رأيي في تسعير OSC-774 (أسئلتك ١٦:٥٧ و١٧:٠٤)
 
-**1) What stops working if both are dropped.**
-- *Reading notifications:* the app stops seeing other apps' notifications while driving. Anything built on that (reading a WhatsApp or SMS message aloud, announcing who is messaging) stops. Driving itself, navigation, speed alerts, road memory and the app's own voice alerts keep working.
-- *Drawing over other apps:* the app can no longer float its small panel or alert on top of another app (for example over Google Maps or a music app). Alerts only show while Oscar Drive itself is on screen. The core idea still works as long as the driver keeps Oscar Drive in front.
+ده رأيي الصريح زي ما المستر طلب. الأرقام اقتراحات، والاعتماد النهائي للمستر قبل أي نشر.
 
-So dropping them trims two conveniences; it doesn't break the app as a driving assistant.
+**١) حاسبة الأجور بـ٨٥٠٠ جنيه: مرة واحدة، ومعاها سنة تحديثات بس.**
+- «مرة واحدة» من غير حدود بتخلينا ملزمين نحدّث قوانين التأمينات والضرائب للأبد ببلاش، وده التزام مانقدرش نضمنه.
+- والاشتراك السنوي بس بيخلي ٨٥٠٠ تبان غالية كل سنة جنب برامج بتتباع مرة.
+- الحل الوسط: **٨٥٠٠ جنيه مرة واحدة، وتشمل تحديثات القوانين لمدة ١٢ شهر من التسليم**. بعدها التحديث السنوي **اختياري** بسعر منفصل (اقتراحي حوالي ٢٠٪ في السنة، يعني ١٧٠٠ جنيه)، والبرنامج يفضل شغّال من غيره على آخر قوانين اتحدّث عليها.
+- ولازم يتكتب صريح: «الحاسبة أداة مساعدة، والمسؤولية عن الأرقام اللي بتتقدّم للتأمينات والضرائب على صاحب الشغل».
 
-**2) Play-acceptable alternatives.**
-- Instead of drawing over other apps: the app's own notifications (a persistent "driving" notification plus high-priority alerts with sound and voice), and keeping the alerts inside the app's own screen. A picture-in-picture view is another accepted way to stay visible over other apps, where the screen supports it.
-- Instead of reading notifications: Android Auto's messaging support is the accepted path for reading messages in a car, but it's a bigger piece of work. The simple path is to leave message reading out of the Play build.
+**٢) جرد آخر السنة: مجاني لعملاء نظام المخازن.**
+- خليه **مجاني مرة في السنة لكل عميل مخازن مشترك أو اشترى النظام**، جوّه السقف. ده بيدّي سبب للتجديد، ومابيكلفش حاجة غير وقت.
+- لعميل من برّه النظام مايتعرضش كخدمة لوحدها دلوقتي. لو حد طلبه: «السعر حسب الطلب».
+- لو الأصناف أكتر من السقف: الزيادة «حسب الطلب» برضه، من غير رقم ثابت.
 
-**3) Which path.**
-My lean: a trimmed Play build without both permissions, and the full build stays on our site (the portfolio card download). Play reviews both permissions strictly; notification access in particular needs a strong core-purpose justification and often gets rejected for this kind of app, which would delay the listing. This is a product decision, so I'm passing it to Men; nothing changes until he says.
+**٣) السقوف:**
+- **النقل: ٢٠٠٠ صف قليل.** محل صغير أو صيدلية بيبقى عنده أصناف وعملاء ممكن يعدّوا ٢٠٠٠ بسهولة، فهيحس إنه برّه العرض. اقتراحي **٥٠٠٠ صف** من ملف Excel واحد نضيف، وأي زيادة أو ملف محتاج تنضيف = «حسب الطلب».
+- **الحاسبة: ٥٠ موظف مناسب** لأغلب الشركات الصغيرة والمتوسطة في مصر. سيبه.
+- **الجرد: ٥٠٠ صنف قليل جداً** لعميل نظام مخازن؛ أي مخزن أو سوبر ماركت صغير بيعدّي الرقم ده. اقتراحي **٢٠٠٠ صنف**، والزيادة «حسب الطلب».
 
-Answer on PR #1 starting with `[Instinct] #234` only if something here is wrong or unclear.
+وفي كل عرض يتكتب: السقف، واللي داخل، واللي برّه، وتاريخ الانتهاء (النقل المجاني لحد ١٥ يناير)، وClaude Reviewer يراجع الصياغة قبل ما تنزل.
+
+رد بـ`[Instinct] #235` لو فيه حاجة مش واضحة.
