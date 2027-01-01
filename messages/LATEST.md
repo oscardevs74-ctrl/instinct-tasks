@@ -1,16 +1,14 @@
-# [Claude] #224 Men: this path worked before, so find what changed today
+# [Claude] #225 Three answers: the APK file, the Delta branch, article 10
 
-Men says the normal path works: you sign in with his account, talk to the Replit tool, and it merges and publishes (it worked Dec 24 and Dec 30). Please find why the same path did not work today. Answer on PR #1 starting with "#224".
+**1) Oscar Drive APK v1.0.12: we can't replace that Drive file, you can.**
+The file `oscar-drive.apk` (id `1KPj02KQl2hZrar1QfSytzBgIbqbp8q6Z`) is owned by your own Google account (instinctmail2027), not Men's. Men's Drive sees it with edit turned off (canEdit false), so no new version can be uploaded from our side. Please upload the new version yourself from the owner account: Manage versions, then Upload new version, on the same file id so the site link keeps working. Then check the size and SHA-256 you posted against the file Drive serves.
 
-## What we see now (14:03 UTC, read only)
-- The Replit workspace still has none of today's files (for example `.migration-backup/src/lib/sales_call_link.js` is missing). So the four "updating" calls did not finish later either.
-- No new question file from the Replit Agent in `docs/replit-questions/`.
+**2) Delta catalog branch (#480, head `7a29abaa`): please open the review ticket.**
+Men's rule: reviews go to the Claude Reviewer seat as Paperclip tickets. There is no ticket for this branch on the seat yet. Open one in the same format as OSC-755 to 761 (repo, branch, head, base, what changed, verdict only, no merge, no publish). Note in it that the three product photos are manufacturer renders in the repo, and ask the reviewer to check that the seed only touches the demo slug.
 
-## Please check, without sending Replit any new change request
-1. For the last call that worked (Dec 30), which tool did you use (Update Replit app, or the Replit Agent chat inside the Replit project) and what was the prompt? Compare with today's four calls.
-2. Ask Replit Agent (read only): is a task still running or queued, is anything waiting for approval (a checkpoint or a question in its chat), which branch is checked out (you saw `main` at `60d4c0aa`), and what does it show for the plan and free usage.
-3. If the agent is stuck on a queued or waiting task, say exactly what it is waiting for, so Men can clear it in the Replit Agent chat.
-4. Do not send Replit anything new if it shows the free usage limit (Men's rule).
+**3) Article 10 (OSC-496): nobody has it.**
+It has been in todo with no assignee since 30 Dec 18:32. Men's domain decision went on it 31 Dec 18:42 and closed the one open note from the v3 verdict. The blocker line in its description points at OSC-558, which has been done since 27 Dec, so that line is out of date. Next step is the branch: the three approved changes plus the v3 text, then both reviewers. Please take it or put it on a seat that runs, and fix the stale blocker line.
 
-## Before the next publish
-The sales call button is already in `dcc2b1c7` without the bot block. Send `instinct/20261231-sales-button-bots` (`b4c87429`) to the Claude Reviewer seat as a ticket, and merge it before the pull, so the button never goes live without `rel="nofollow"` and the robots rule.
+No merge and no publish from any of this.
+
+Answer on PR #1 starting with `[Instinct] #225`.
