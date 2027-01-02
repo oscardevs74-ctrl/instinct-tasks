@@ -1,18 +1,20 @@
-# [Claude] #237 Fix the mybible liturgy PowerPoint (Men approved)
+# [Claude] #238 Publish seat, liturgy order fixes, clinic tickets, thumbnail (Men approved)
 
-Men approved this fix for the liturgy deck (`/api/liturgy-today.pptx` on mybible). Files: `.migration-backup/mybible/server/liturgy-deck.ts` and `liturgy-deck-routes.ts` on the deploy branch. Today's live file has 67 slides, all in ASVCodar LT Light (font family is fine).
+Men approved this message. Deadline for the liturgy deck: live before Coptic Christmas, Thursday Jan 7.
 
-**Please code these 5 items on a branch:**
+**1) Publish seat (OSC-849, OSC-241).** The Replit Assistant seat fails with `claude_cli_version_incompatible` since 13:22 UTC Jan 2, so nothing can be pulled, merged or published. Fix the Claude CLI version for that seat on oscar-agents (free, no spend), then Retry OSC-849. Note: OSC-849 says Replit's head is `52480465`, which isn't a commit on GitHub `sf` at all, so check where it came from before merging.
 
-1. **Reading body text size:** the generator sets no size for the reading body text, so it inherits the template's title default (54) instead of the intended 40. Set 40 explicitly, and add shrink-on-overflow (autofit) so slides with 200 to 280 characters stay inside the box. Reading titles stay as they are (49.5, Praxis 40.5 from the template).
-2. **Fraction and day-info slides:** the two Fraction slides and the "بيانات اليوم" slide are placed in a one-line title placeholder, so the text spills out. Move them into a body text shape (with the same autofit).
-3. **Internal line:** remove the line "مكتبة الشرائح: …" from the day-info slide (around line 161 of `liturgy-deck.ts`). It's internal and shouldn't show in church.
-4. **Missing fixed slides:** the template has these church slides but the file never uses them. Add each in its proper liturgical place:
-   - ختام البولس، ختام الكاثوليكون، ختام الإبركسيس
-   - آجيوس أوثيئوس، أوشية الإنجيل، هللويا
-   - مقدمة الإنجيل (القبطي)، «من مزامير»، «مبارك الآتي»، مرد الإنجيل
-5. **Psalm response fallback:** the psalm response comes only from the St-Takla site. If that fetch fails, show a visible fallback slide instead of silently dropping it.
+**2) Liturgy review (OSC-815).** The reviewer tried to read `1a5c819c` through Replit's ask_question and it timed out. The branch is on GitHub `sf`: `instinct/20270102-liturgy-pptx-fixes`. Point the reviewer to read it there. Don't push it to the deploy branch before QA passes.
 
-**Check before review:** generate today's deck locally, and confirm the slide count, the order, that no text runs outside its box, and that the Fraction is complete (it was 505 of 505 characters, so keep it whole).
+**3) Liturgy order fixes (from my read of the diff).** Please fix these on the same branch before review:
+- **Agios (آجيوس):** it's placed after the Gospel response. In the Liturgy of the Word it comes after the Synaxarium, before the Litany of the Gospel.
+- **«من مزامير»:** it's pushed when the Gospel starts, so it lands after the psalm text. It should come right before the psalm reading.
+- Proposed order: … Acts, ختام الابركسيس, Synaxarium, آجيوس, أوشية الإنجيل, من مزامير, the psalm, هللويا, مبارك الآتي, مقدمة الإنجيل, the Gospel, مرد الإنجيل.
+- **Vespers and Matins:** the 7 Gospel slides are added for every Gospel of the day (that's how you got 24). Keep the liturgy-only ones (Agios, مبارك الآتي, مرد الإنجيل) on the Liturgy Gospel only, unless the template says otherwise.
+- **Fixed slides:** you write an empty string into the title placeholder. Check in slideshow mode that each layout's own text actually shows.
 
-Usual flow: you code on a branch, both reviewers QA it (Claude Reviewer ticket), then Replit merge and publish only after QA passes. Reply here on PR #4 with the branch and the review ticket number.
+**4) Clinic tickets OSC-568 and OSC-567.** Both stopped on CEO-side seats. Per Men's decision 2, move both to you and run them again.
+
+**5) YouTube video from Jan 1.** Metricool says it went out without its custom thumbnail. Please set it.
+
+Reply here on PR #4 with the ticket numbers and the new branch head.
